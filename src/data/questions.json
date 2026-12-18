@@ -1,0 +1,3449 @@
+{
+ "sections": [
+  "Fonctionnement personnel",
+  "École et façon d'apprendre",
+  "Tes centres d'intérêt",
+  "Les activités que tu aimes",
+  "Relations aux autres et travail d'équipe",
+  "Ta manière idéale de travailler",
+  "Stress, responsabilités et contraintes",
+  "Conditions de vie et travail",
+  "Les études après le bac",
+  "Tes expériences concrètes",
+  "Projection et bilan"
+ ],
+ "questions": [
+  {
+   "id": 1,
+   "section": 1,
+   "text": "Dans quelles situations te sens-tu le plus efficace ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Lorsque je dois résoudre un problème logique ou mathématique."
+    },
+    {
+     "key": "B",
+     "label": "Lorsque je dois expliquer quelque chose à quelqu'un."
+    },
+    {
+     "key": "C",
+     "label": "Lorsque je dois organiser un événement ou un projet."
+    },
+    {
+     "key": "D",
+     "label": "Lorsque je dois réparer, assembler ou fabriquer un objet."
+    },
+    {
+     "key": "E",
+     "label": "Lorsque je dois imaginer et créer quelque chose."
+    },
+    {
+     "key": "F",
+     "label": "Lorsque je dois rechercher et analyser des informations."
+    },
+    {
+     "key": "G",
+     "label": "Lorsque je dois négocier ou convaincre quelqu'un."
+    },
+    {
+     "key": "H",
+     "label": "Lorsque je dois prendre une décision rapidement."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "text": "Face à une situation que tu ne connais pas, comment réagis-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Je cherche immédiatement à comprendre."
+    },
+    {
+     "key": "B",
+     "label": "J'essaie directement, quitte à me tromper."
+    },
+    {
+     "key": "C",
+     "label": "Je demande des conseils."
+    },
+    {
+     "key": "D",
+     "label": "Je préfère observer avant d'agir."
+    },
+    {
+     "key": "E",
+     "label": "Je prends le temps d'évaluer les possibilités avant de me lancer."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "text": "Qu'est-ce que les autres viennent le plus souvent te demander ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des conseils personnels."
+    },
+    {
+     "key": "B",
+     "label": "De l'aide pour comprendre quelque chose."
+    },
+    {
+     "key": "C",
+     "label": "De l'aide technique ou informatique."
+    },
+    {
+     "key": "D",
+     "label": "De l'aide pour organiser quelque chose."
+    },
+    {
+     "key": "E",
+     "label": "De l'aide pour résoudre un problème."
+    },
+    {
+     "key": "F",
+     "label": "De l'aide pour prendre une décision."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "text": "Comment te sens-tu lorsque tu dois parler devant plusieurs personnes ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Très à l'aise."
+    },
+    {
+     "key": "B",
+     "label": "Plutôt à l'aise."
+    },
+    {
+     "key": "C",
+     "label": "À l'aise si je maîtrise le sujet."
+    },
+    {
+     "key": "D",
+     "label": "Plutôt mal à l'aise."
+    },
+    {
+     "key": "E",
+     "label": "Très mal à l'aise."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 5,
+   "section": 1,
+   "text": "Comment gères-tu généralement le stress ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Je reste calme et je réfléchis."
+    },
+    {
+     "key": "B",
+     "label": "Je m'organise pour reprendre le contrôle."
+    },
+    {
+     "key": "C",
+     "label": "Je demande de l'aide."
+    },
+    {
+     "key": "D",
+     "label": "J'ai besoin de temps pour retrouver mon calme."
+    },
+    {
+     "key": "E",
+     "label": "J'ai tendance à perdre mes moyens."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 6,
+   "section": 1,
+   "text": "Dans ton travail, tu préfères :",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des consignes très précises."
+    },
+    {
+     "key": "B",
+     "label": "Un cadre général avec une certaine liberté."
+    },
+    {
+     "key": "C",
+     "label": "Une grande autonomie."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 7,
+   "section": 1,
+   "text": "Comment préfères-tu préparer un projet ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Tout planifier à l'avance."
+    },
+    {
+     "key": "B",
+     "label": "Préparer les grandes lignes puis improviser."
+    },
+    {
+     "key": "C",
+     "label": "Commencer directement et m'adapter."
+    },
+    {
+     "key": "D",
+     "label": "Répartir l'organisation avec les autres membres du projet."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 8,
+   "section": 1,
+   "text": "Comment te comportes-tu face aux détails ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Je remarque facilement les petites erreurs."
+    },
+    {
+     "key": "B",
+     "label": "Je suis attentif aux détails lorsque c'est nécessaire."
+    },
+    {
+     "key": "C",
+     "label": "Je préfère me concentrer sur l'ensemble."
+    },
+    {
+     "key": "D",
+     "label": "J'ai parfois du mal à repérer les petits détails."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 9,
+   "section": 1,
+   "text": "Lorsque tu rencontres une difficulté, que fais-tu le plus souvent ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Je persévère jusqu'à trouver une solution."
+    },
+    {
+     "key": "B",
+     "label": "Je cherche une autre méthode."
+    },
+    {
+     "key": "C",
+     "label": "Je demande de l'aide."
+    },
+    {
+     "key": "D",
+     "label": "Je fais une pause avant de reprendre."
+    },
+    {
+     "key": "E",
+     "label": "Je change de priorité et j'y reviens plus tard."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 10,
+   "section": 1,
+   "text": "Qu'est-ce qui te donne le plus confiance en toi ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Réussir quelque chose de difficile."
+    },
+    {
+     "key": "B",
+     "label": "Être reconnu pour mon travail."
+    },
+    {
+     "key": "C",
+     "label": "Me sentir utile aux autres."
+    },
+    {
+     "key": "D",
+     "label": "Maîtriser un domaine."
+    },
+    {
+     "key": "E",
+     "label": "Être autonome."
+    },
+    {
+     "key": "F",
+     "label": "Créer quelque chose dont je suis fier."
+    },
+    {
+     "key": "G",
+     "label": "Travailler avec des personnes en qui j'ai confiance."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 11,
+   "section": 2,
+   "text": "Quelles matières préfères-tu actuellement ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Mathématiques."
+    },
+    {
+     "key": "B",
+     "label": "Physique-chimie."
+    },
+    {
+     "key": "C",
+     "label": "SVT."
+    },
+    {
+     "key": "D",
+     "label": "Informatique / NSI."
+    },
+    {
+     "key": "E",
+     "label": "Français / littérature."
+    },
+    {
+     "key": "F",
+     "label": "Histoire-géographie."
+    },
+    {
+     "key": "G",
+     "label": "Philosophie."
+    },
+    {
+     "key": "H",
+     "label": "Langues étrangères."
+    },
+    {
+     "key": "I",
+     "label": "SES / économie."
+    },
+    {
+     "key": "J",
+     "label": "Arts / musique."
+    },
+    {
+     "key": "K",
+     "label": "EPS."
+    },
+    {
+     "key": "L",
+     "label": "Autre matière."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 12,
+   "section": 2,
+   "text": "Dans quelles matières as-tu le plus de facilités ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Matières scientifiques."
+    },
+    {
+     "key": "B",
+     "label": "Matières littéraires."
+    },
+    {
+     "key": "C",
+     "label": "Matières économiques."
+    },
+    {
+     "key": "D",
+     "label": "Langues."
+    },
+    {
+     "key": "E",
+     "label": "Matières artistiques."
+    },
+    {
+     "key": "F",
+     "label": "Informatique."
+    },
+    {
+     "key": "G",
+     "label": "Matières pratiques et techniques."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 13,
+   "section": 2,
+   "text": "Quelle matière aimerais-tu approfondir, même si elle te demande des efforts ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Mathématiques et sciences."
+    },
+    {
+     "key": "B",
+     "label": "Informatique et numérique."
+    },
+    {
+     "key": "C",
+     "label": "Santé et biologie."
+    },
+    {
+     "key": "D",
+     "label": "Économie et gestion."
+    },
+    {
+     "key": "E",
+     "label": "Langues."
+    },
+    {
+     "key": "F",
+     "label": "Histoire et sciences humaines."
+    },
+    {
+     "key": "G",
+     "label": "Arts et création."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 14,
+   "section": 2,
+   "text": "Quel type d'enseignement te plaît le plus ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Les cours théoriques."
+    },
+    {
+     "key": "B",
+     "label": "Les exercices et les problèmes."
+    },
+    {
+     "key": "C",
+     "label": "Les travaux pratiques."
+    },
+    {
+     "key": "D",
+     "label": "Les projets en groupe."
+    },
+    {
+     "key": "E",
+     "label": "Les expériences et manipulations."
+    },
+    {
+     "key": "F",
+     "label": "Les présentations et débats."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 15,
+   "section": 2,
+   "text": "Comment préfères-tu apprendre quelque chose de nouveau ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "En lisant et en prenant des notes."
+    },
+    {
+     "key": "B",
+     "label": "En écoutant des explications."
+    },
+    {
+     "key": "C",
+     "label": "En regardant des vidéos ou des démonstrations."
+    },
+    {
+     "key": "D",
+     "label": "En pratiquant directement."
+    },
+    {
+     "key": "E",
+     "label": "En échangeant avec d'autres personnes."
+    },
+    {
+     "key": "F",
+     "label": "En faisant des exercices."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 16,
+   "section": 2,
+   "text": "Quels types d'exercices préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Ceux qui ont une réponse précise."
+    },
+    {
+     "key": "B",
+     "label": "Ceux qui demandent une réflexion approfondie."
+    },
+    {
+     "key": "C",
+     "label": "Ceux qui laissent place à la créativité."
+    },
+    {
+     "key": "D",
+     "label": "Ceux qui demandent de résoudre un problème concret."
+    },
+    {
+     "key": "E",
+     "label": "Ceux qui nécessitent de rechercher des informations."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 17,
+   "section": 2,
+   "text": "Quelle activité scolaire te correspond le mieux ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Écrire et rédiger."
+    },
+    {
+     "key": "B",
+     "label": "Calculer et résoudre des problèmes."
+    },
+    {
+     "key": "C",
+     "label": "Analyser et argumenter."
+    },
+    {
+     "key": "D",
+     "label": "Créer et imaginer."
+    },
+    {
+     "key": "E",
+     "label": "Expérimenter et manipuler."
+    },
+    {
+     "key": "F",
+     "label": "Programmer et utiliser des outils numériques."
+    },
+    {
+     "key": "G",
+     "label": "Expliquer et présenter."
+    },
+    {
+     "key": "H",
+     "label": "Construire et réaliser."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 18,
+   "section": 2,
+   "text": "Quel format de travail préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Un seul projet approfondi pendant plusieurs semaines."
+    },
+    {
+     "key": "B",
+     "label": "Plusieurs petits projets différents."
+    },
+    {
+     "key": "C",
+     "label": "Des exercices courts et variés."
+    },
+    {
+     "key": "D",
+     "label": "Des projets pratiques avec un résultat à présenter ou à tester."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 19,
+   "section": 2,
+   "text": "Qu'est-ce qui t'ennuie le plus à l'école ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Apprendre par cœur."
+    },
+    {
+     "key": "B",
+     "label": "Rester assis longtemps."
+    },
+    {
+     "key": "C",
+     "label": "Faire toujours les mêmes exercices."
+    },
+    {
+     "key": "D",
+     "label": "Ne pas comprendre l'utilité de ce que j'apprends."
+    },
+    {
+     "key": "E",
+     "label": "Travailler en groupe."
+    },
+    {
+     "key": "F",
+     "label": "Avoir trop de travail."
+    },
+    {
+     "key": "G",
+     "label": "Le manque de liberté."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 20,
+   "section": 2,
+   "text": "Dans un travail de groupe, quel rôle prends-tu spontanément ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Celui qui propose des idées."
+    },
+    {
+     "key": "B",
+     "label": "Celui qui organise."
+    },
+    {
+     "key": "C",
+     "label": "Celui qui réalise les tâches."
+    },
+    {
+     "key": "D",
+     "label": "Celui qui explique."
+    },
+    {
+     "key": "E",
+     "label": "Celui qui présente le résultat."
+    },
+    {
+     "key": "F",
+     "label": "Celui qui trouve des compromis."
+    },
+    {
+     "key": "G",
+     "label": "Je préfère travailler seul."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 21,
+   "section": 2,
+   "text": "Quel type de projet scolaire t'a le plus rendu fier ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Un projet scientifique ou technique."
+    },
+    {
+     "key": "B",
+     "label": "Un projet artistique ou créatif."
+    },
+    {
+     "key": "C",
+     "label": "Un exposé ou une présentation."
+    },
+    {
+     "key": "D",
+     "label": "Un travail d'écriture."
+    },
+    {
+     "key": "E",
+     "label": "Un projet collectif."
+    },
+    {
+     "key": "F",
+     "label": "Une réalisation pratique."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 22,
+   "section": 2,
+   "text": "Qu'aimerais-tu retrouver dans tes futures études ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des cours intéressants."
+    },
+    {
+     "key": "B",
+     "label": "Des projets concrets."
+    },
+    {
+     "key": "C",
+     "label": "Des stages."
+    },
+    {
+     "key": "D",
+     "label": "Des travaux pratiques."
+    },
+    {
+     "key": "E",
+     "label": "Une bonne ambiance."
+    },
+    {
+     "key": "F",
+     "label": "De l'autonomie."
+    },
+    {
+     "key": "G",
+     "label": "Des débouchés professionnels variés."
+    },
+    {
+     "key": "H",
+     "label": "Un accompagnement régulier."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 23,
+   "section": 3,
+   "text": "À quel point le numérique, l'informatique, la programmation et les nouvelles technologies t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 24,
+   "section": 3,
+   "text": "À quel point les sciences, la recherche, la physique, la chimie et l'espace t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 25,
+   "section": 3,
+   "text": "À quel point la santé, la médecine, la biologie et le fonctionnement du corps humain t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 26,
+   "section": 3,
+   "text": "À quel point la psychologie, les relations humaines et l'accompagnement t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 27,
+   "section": 3,
+   "text": "À quel point l'histoire, la géographie, la politique et l'actualité t'intéressent-elles ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 28,
+   "section": 3,
+   "text": "À quel point l'économie, le commerce, la finance, le droit et les entreprises t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 29,
+   "section": 3,
+   "text": "À quel point les langues, les voyages et les cultures étrangères t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 30,
+   "section": 3,
+   "text": "À quel point la littérature, l'écriture, le journalisme et la communication t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 31,
+   "section": 3,
+   "text": "À quel point l'art, le dessin, le design, la musique, la photographie et la vidéo t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 32,
+   "section": 3,
+   "text": "À quel point la nature, les animaux, l'agriculture et l'environnement t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 33,
+   "section": 3,
+   "text": "À quel point la construction, la mécanique, le bricolage et la réparation t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 34,
+   "section": 3,
+   "text": "À quel point le sport, l'activité physique et l'entraînement t'intéressent-ils ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 5,
+   "scaleHelp": "1 = aucun intérêt ; 5 = passion / envie d'approfondir."
+  },
+  {
+   "id": 35,
+   "section": 4,
+   "text": "À quel point aimerais-tu résoudre une énigme ou un problème complexe ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 36,
+   "section": 4,
+   "text": "À quel point aimerais-tu faire des calculs et analyser des chiffres ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 37,
+   "section": 4,
+   "text": "À quel point aimerais-tu rechercher, vérifier et comparer des informations ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 38,
+   "section": 4,
+   "text": "À quel point aimerais-tu lire, analyser ou résumer un texte ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 39,
+   "section": 4,
+   "text": "À quel point aimerais-tu écrire, raconter ou défendre une idée ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 40,
+   "section": 4,
+   "text": "À quel point aimerais-tu dessiner, imaginer un visuel ou créer un design ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 41,
+   "section": 4,
+   "text": "À quel point aimerais-tu photographier, filmer ou faire du montage vidéo ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 42,
+   "section": 4,
+   "text": "À quel point aimerais-tu programmer, créer un site ou développer une application ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 43,
+   "section": 4,
+   "text": "À quel point aimerais-tu construire, réparer ou manipuler des objets ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 44,
+   "section": 4,
+   "text": "À quel point aimerais-tu utiliser des machines, des outils ou du matériel technique ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 45,
+   "section": 4,
+   "text": "À quel point aimerais-tu faire des expériences et observer des phénomènes scientifiques ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 46,
+   "section": 4,
+   "text": "À quel point aimerais-tu organiser, planifier et gérer un projet ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 47,
+   "section": 4,
+   "text": "À quel point aimerais-tu expliquer et transmettre des connaissances ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 48,
+   "section": 4,
+   "text": "À quel point aimerais-tu écouter, conseiller ou accompagner quelqu'un ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 49,
+   "section": 4,
+   "text": "À quel point aimerais-tu convaincre, négocier ou vendre une idée ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 50,
+   "section": 4,
+   "text": "À quel point aimerais-tu diriger ou coordonner une équipe ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 51,
+   "section": 4,
+   "text": "À quel point aimerais-tu travailler avec des enfants ou des adolescents ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 52,
+   "section": 4,
+   "text": "À quel point aimerais-tu travailler avec des animaux, des plantes ou la nature ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 53,
+   "section": 4,
+   "text": "À quel point aimerais-tu travailler dehors et être physiquement actif ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 54,
+   "section": 4,
+   "text": "À quel point aimerais-tu voyager ou te déplacer régulièrement dans le cadre de ton travail ?",
+   "note": "",
+   "type": "scale",
+   "max": 1,
+   "options": [],
+   "hasInfo": false,
+   "scaleMax": 4,
+   "scaleHelp": "1 = je n'aime vraiment pas ; 2 = je n'aime plutôt pas ; 3 = j'aime bien ; 4 = j'adore."
+  },
+  {
+   "id": 55,
+   "section": 5,
+   "text": "Comment te sens-tu lorsque tu es entouré de nombreuses personnes toute la journée ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "J'adore."
+    },
+    {
+     "key": "B",
+     "label": "J'aime bien."
+    },
+    {
+     "key": "C",
+     "label": "Cela me demande de l'énergie mais me convient."
+    },
+    {
+     "key": "D",
+     "label": "Cela me fatigue."
+    },
+    {
+     "key": "E",
+     "label": "Je préfère travailler dans un environnement peu fréquenté."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 56,
+   "section": 5,
+   "text": "Quels échanges préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Beaucoup de conversations courtes, comme dans l'accueil ou le commerce."
+    },
+    {
+     "key": "B",
+     "label": "Quelques conversations longues et approfondies, comme dans le conseil ou l'accompagnement."
+    },
+    {
+     "key": "C",
+     "label": "Des échanges principalement professionnels et ciblés, comme dans une équipe technique."
+    },
+    {
+     "key": "D",
+     "label": "Des échanges variés, courts et longs, selon les besoins."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 57,
+   "section": 5,
+   "text": "Comment te sens-tu lorsque tu dois parler à des inconnus ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Très à l'aise."
+    },
+    {
+     "key": "B",
+     "label": "Plutôt à l'aise."
+    },
+    {
+     "key": "C",
+     "label": "À l'aise lorsque j'ai un objectif précis."
+    },
+    {
+     "key": "D",
+     "label": "Plutôt mal à l'aise."
+    },
+    {
+     "key": "E",
+     "label": "Très mal à l'aise."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 58,
+   "section": 5,
+   "text": "Aimerais-tu écouter et aider les personnes qui rencontrent des difficultés ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, beaucoup."
+    },
+    {
+     "key": "B",
+     "label": "Oui, si je peux réellement les aider."
+    },
+    {
+     "key": "C",
+     "label": "Oui, dans un cadre défini et avec des limites claires."
+    },
+    {
+     "key": "D",
+     "label": "Pas particulièrement."
+    },
+    {
+     "key": "E",
+     "label": "Non."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 59,
+   "section": 5,
+   "text": "Qui aimerais-tu aider dans ton travail ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Une personne directement, dans un échange individuel."
+    },
+    {
+     "key": "B",
+     "label": "Un groupe de personnes, par exemple une classe ou une équipe."
+    },
+    {
+     "key": "C",
+     "label": "Un grand nombre de personnes indirectement, grâce à une solution ou une création."
+    },
+    {
+     "key": "D",
+     "label": "Des entreprises ou des organisations."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 60,
+   "section": 5,
+   "text": "Pourrais-tu travailler toute la journée avec des clients, patients, élèves ou usagers ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, cela me conviendrait."
+    },
+    {
+     "key": "B",
+     "label": "Oui, si les échanges sont variés."
+    },
+    {
+     "key": "C",
+     "label": "Oui, mais seulement une partie de la journée."
+    },
+    {
+     "key": "D",
+     "label": "Je préférerais limiter les contacts directs."
+    },
+    {
+     "key": "E",
+     "label": "Non, ce ne serait pas adapté à mes préférences."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 61,
+   "section": 5,
+   "text": "Pourrais-tu travailler une grande partie de la journée avec peu de contacts humains ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, cela me conviendrait."
+    },
+    {
+     "key": "B",
+     "label": "Oui, à condition d'avoir quelques échanges dans la journée."
+    },
+    {
+     "key": "C",
+     "label": "Je préférerais alterner les périodes seul et en équipe."
+    },
+    {
+     "key": "D",
+     "label": "Non, j'ai besoin de nombreux échanges."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 62,
+   "section": 5,
+   "text": "Comment préfères-tu travailler ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Principalement seul, avec des échanges ponctuels."
+    },
+    {
+     "key": "B",
+     "label": "À deux, pour partager les tâches et les idées."
+    },
+    {
+     "key": "C",
+     "label": "En petite équipe, avec une coordination régulière."
+    },
+    {
+     "key": "D",
+     "label": "En grande équipe, avec des rôles bien répartis."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 63,
+   "section": 5,
+   "text": "Quel rôle aimerais-tu avoir dans une équipe ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Responsable ou dirigeant."
+    },
+    {
+     "key": "B",
+     "label": "Spécialiste dans mon domaine."
+    },
+    {
+     "key": "C",
+     "label": "Membre de l'équipe chargé de réaliser les missions."
+    },
+    {
+     "key": "D",
+     "label": "Coordinateur qui fait avancer le travail collectif."
+    },
+    {
+     "key": "E",
+     "label": "Conseiller ou personne ressource."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 64,
+   "section": 5,
+   "text": "Comment réagis-tu face aux désaccords et aux conflits ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "J'aime trouver une solution et négocier."
+    },
+    {
+     "key": "B",
+     "label": "Je cherche à calmer la situation."
+    },
+    {
+     "key": "C",
+     "label": "J'exprime mon point de vue calmement."
+    },
+    {
+     "key": "D",
+     "label": "Je préfère éviter les conflits."
+    },
+    {
+     "key": "E",
+     "label": "Je suis rapidement mal à l'aise."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 65,
+   "section": 6,
+   "text": "Avec quoi aimerais-tu travailler principalement ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des personnes, par exemple dans l'accompagnement, la santé ou l'enseignement."
+    },
+    {
+     "key": "B",
+     "label": "Des objets et des machines, par exemple dans la mécanique ou la maintenance."
+    },
+    {
+     "key": "C",
+     "label": "Des informations et des données, par exemple dans l'analyse ou la gestion."
+    },
+    {
+     "key": "D",
+     "label": "Des idées et des concepts, par exemple dans la recherche ou la stratégie."
+    },
+    {
+     "key": "E",
+     "label": "Des créations artistiques, par exemple dans le design ou la communication."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 66,
+   "section": 6,
+   "text": "Quelle place aimerais-tu donner à la réflexion et à l'action manuelle ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Principalement réfléchir, analyser et concevoir."
+    },
+    {
+     "key": "B",
+     "label": "Principalement manipuler, fabriquer ou intervenir."
+    },
+    {
+     "key": "C",
+     "label": "Alterner conception et réalisation, comme dans certains métiers d'ingénierie ou de prototypage."
+    },
+    {
+     "key": "D",
+     "label": "Combiner réflexion, échanges et interventions pratiques, comme dans certains métiers de terrain."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 67,
+   "section": 6,
+   "text": "Quel rythme de journées préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des journées organisées et prévisibles, comme dans certaines fonctions administratives ou comptables."
+    },
+    {
+     "key": "B",
+     "label": "Un cadre régulier avec des missions différentes, comme dans certains laboratoires ou postes de gestion de projet."
+    },
+    {
+     "key": "C",
+     "label": "Des journées variées avec de nouvelles situations, comme dans l'événementiel ou le journalisme."
+    },
+    {
+     "key": "D",
+     "label": "Des journées avec beaucoup d'imprévus et d'interventions, comme dans certains métiers de l'urgence ou du dépannage."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 68,
+   "section": 6,
+   "text": "Quel rythme de travail préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Une routine régulière avec des tâches bien définies."
+    },
+    {
+     "key": "B",
+     "label": "Une alternance entre tâches habituelles et nouveautés."
+    },
+    {
+     "key": "C",
+     "label": "Des missions qui changent fréquemment."
+    },
+    {
+     "key": "D",
+     "label": "Des interventions ponctuelles et imprévisibles."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 69,
+   "section": 6,
+   "text": "Dans ton futur métier, tu préfères :",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Recevoir des consignes précises pour chaque tâche."
+    },
+    {
+     "key": "B",
+     "label": "Avoir des objectifs clairs et choisir comment les atteindre."
+    },
+    {
+     "key": "C",
+     "label": "Être largement autonome dans l'organisation de mon travail."
+    },
+    {
+     "key": "D",
+     "label": "Travailler avec un responsable ou une équipe qui m'accompagne régulièrement."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 70,
+   "section": 6,
+   "text": "Comment préfères-tu acquérir les compétences nécessaires ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Apprendre d'abord la théorie puis pratiquer."
+    },
+    {
+     "key": "B",
+     "label": "Apprendre directement en pratiquant."
+    },
+    {
+     "key": "C",
+     "label": "Alterner cours théoriques et mises en pratique, comme en BUT ou en formation professionnelle."
+    },
+    {
+     "key": "D",
+     "label": "Observer un professionnel puis essayer à mon tour."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 71,
+   "section": 6,
+   "text": "Quelle importance accordes-tu à la précision dans ton travail ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "J'aime les tâches qui demandent une grande précision, comme les analyses ou les réglages techniques."
+    },
+    {
+     "key": "B",
+     "label": "Je peux être précis quand la tâche l'exige."
+    },
+    {
+     "key": "C",
+     "label": "Je préfère privilégier la rapidité et l'efficacité lorsque c'est possible."
+    },
+    {
+     "key": "D",
+     "label": "Je préfère les tâches créatives où plusieurs résultats peuvent être acceptables."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 72,
+   "section": 6,
+   "text": "Quel type de projets préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Plusieurs petits projets différents."
+    },
+    {
+     "key": "B",
+     "label": "Un grand projet sur plusieurs mois."
+    },
+    {
+     "key": "C",
+     "label": "Alterner projets courts et projets longs, par exemple dans la gestion de projet."
+    },
+    {
+     "key": "D",
+     "label": "Des missions ponctuelles avec un résultat rapide."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 73,
+   "section": 6,
+   "text": "Qu'est-ce qui te satisfait le plus à la fin d'une journée ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Avoir terminé quelque chose de concret, comme une réparation ou une réalisation."
+    },
+    {
+     "key": "B",
+     "label": "Avoir appris quelque chose ou progressé dans une compétence."
+    },
+    {
+     "key": "C",
+     "label": "Avoir aidé quelqu'un ou répondu à un besoin."
+    },
+    {
+     "key": "D",
+     "label": "Avoir résolu un problème difficile."
+    },
+    {
+     "key": "E",
+     "label": "Avoir créé quelque chose."
+    },
+    {
+     "key": "F",
+     "label": "Avoir fait avancer un projet important."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 74,
+   "section": 6,
+   "text": "Où aimerais-tu principalement travailler ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Dans un bureau."
+    },
+    {
+     "key": "B",
+     "label": "Dans un atelier ou un laboratoire."
+    },
+    {
+     "key": "C",
+     "label": "Dans un établissement accueillant du public."
+    },
+    {
+     "key": "D",
+     "label": "À l'extérieur."
+    },
+    {
+     "key": "E",
+     "label": "Dans plusieurs lieux, selon les missions."
+    },
+    {
+     "key": "F",
+     "label": "À distance, depuis chez moi."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 75,
+   "section": 6,
+   "text": "Quelle ambiance de travail te conviendrait le mieux ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Très calme, avec peu d'interruptions."
+    },
+    {
+     "key": "B",
+     "label": "Plutôt calme, avec des échanges ponctuels."
+    },
+    {
+     "key": "C",
+     "label": "Animée et dynamique, avec des interactions fréquentes."
+    },
+    {
+     "key": "D",
+     "label": "Très active, avec du mouvement et des changements réguliers."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 76,
+   "section": 6,
+   "text": "Quelle place aimerais-tu donner au numérique dans ton futur travail ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Une place centrale, comme dans le développement ou l'analyse de données."
+    },
+    {
+     "key": "B",
+     "label": "Une place importante parmi d'autres outils, comme dans l'ingénierie ou la communication."
+    },
+    {
+     "key": "C",
+     "label": "Une utilisation ponctuelle, par exemple pour gérer des dossiers ou consulter des informations."
+    },
+    {
+     "key": "D",
+     "label": "Très peu d'utilisation, avec davantage de travail manuel ou de terrain."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 77,
+   "section": 7,
+   "text": "Aimerais-tu avoir des responsabilités importantes ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, beaucoup."
+    },
+    {
+     "key": "B",
+     "label": "Oui, progressivement, après avoir acquis de l'expérience."
+    },
+    {
+     "key": "C",
+     "label": "Quelques responsabilités seulement."
+    },
+    {
+     "key": "D",
+     "label": "Je préfère avoir peu de responsabilités."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 78,
+   "section": 7,
+   "text": "Comment te sentirais-tu face à des décisions ayant des conséquences importantes ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Cela me motiverait."
+    },
+    {
+     "key": "B",
+     "label": "Je pourrais les prendre avec de l'expérience et une préparation."
+    },
+    {
+     "key": "C",
+     "label": "Je préférerais partager ces décisions avec une équipe."
+    },
+    {
+     "key": "D",
+     "label": "Cela m'inquiéterait et je préférerais éviter ce type de responsabilité."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 79,
+   "section": 7,
+   "text": "Pourrais-tu gérer une situation urgente ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, je pense bien réagir."
+    },
+    {
+     "key": "B",
+     "label": "Oui, si j'ai été formé et préparé."
+    },
+    {
+     "key": "C",
+     "label": "Je pourrais gérer certaines urgences, mais pas toutes."
+    },
+    {
+     "key": "D",
+     "label": "Je préférerais éviter les situations urgentes."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 80,
+   "section": 7,
+   "text": "Comment supportes-tu les délais courts et la pression ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Très bien."
+    },
+    {
+     "key": "B",
+     "label": "Plutôt bien."
+    },
+    {
+     "key": "C",
+     "label": "Je peux les gérer ponctuellement."
+    },
+    {
+     "key": "D",
+     "label": "Je les supporte difficilement."
+    },
+    {
+     "key": "E",
+     "label": "Je préfère travailler sans pression excessive."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 81,
+   "section": 7,
+   "text": "Pourrais-tu travailler régulièrement avec des personnes énervées ou insatisfaites ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, sans problème."
+    },
+    {
+     "key": "B",
+     "label": "Oui, si je peux chercher une solution."
+    },
+    {
+     "key": "C",
+     "label": "Occasionnellement, mais pas toute la journée."
+    },
+    {
+     "key": "D",
+     "label": "Difficilement."
+    },
+    {
+     "key": "E",
+     "label": "Non."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 82,
+   "section": 7,
+   "text": "Quel niveau de stress professionnel pourrais-tu accepter ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Très faible uniquement."
+    },
+    {
+     "key": "B",
+     "label": "Faible à modéré."
+    },
+    {
+     "key": "C",
+     "label": "Modéré."
+    },
+    {
+     "key": "D",
+     "label": "Assez élevé si le travail m'intéresse et que je suis bien préparé."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 83,
+   "section": 7,
+   "text": "Qu'est-ce qui pourrait le plus te faire perdre ta motivation ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "La répétition des tâches."
+    },
+    {
+     "key": "B",
+     "label": "Le manque de reconnaissance."
+    },
+    {
+     "key": "C",
+     "label": "Le manque de liberté."
+    },
+    {
+     "key": "D",
+     "label": "Le manque de contacts humains."
+    },
+    {
+     "key": "E",
+     "label": "Trop de pression."
+    },
+    {
+     "key": "F",
+     "label": "L'absence de sens dans mon travail."
+    },
+    {
+     "key": "G",
+     "label": "Le manque de perspectives d'évolution."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 84,
+   "section": 7,
+   "text": "Qu'est-ce qui pourrait le plus te motiver au quotidien ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Voir des résultats concrets."
+    },
+    {
+     "key": "B",
+     "label": "Apprendre et progresser."
+    },
+    {
+     "key": "C",
+     "label": "Aider les autres."
+    },
+    {
+     "key": "D",
+     "label": "Gagner en autonomie."
+    },
+    {
+     "key": "E",
+     "label": "Être bien rémunéré."
+    },
+    {
+     "key": "F",
+     "label": "Créer ou innover."
+    },
+    {
+     "key": "G",
+     "label": "Être reconnu pour mon travail."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 85,
+   "section": 7,
+   "text": "Quelle contrainte pourrais-tu accepter le plus facilement ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des horaires variables."
+    },
+    {
+     "key": "B",
+     "label": "Des déplacements réguliers."
+    },
+    {
+     "key": "C",
+     "label": "Des études longues."
+    },
+    {
+     "key": "D",
+     "label": "Des responsabilités importantes."
+    },
+    {
+     "key": "E",
+     "label": "Un travail physiquement exigeant."
+    },
+    {
+     "key": "F",
+     "label": "Une forte charge de travail ponctuelle."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 86,
+   "section": 7,
+   "text": "Quelle contrainte voudrais-tu absolument éviter ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des horaires irréguliers."
+    },
+    {
+     "key": "B",
+     "label": "Trop de stress."
+    },
+    {
+     "key": "C",
+     "label": "Un travail répétitif."
+    },
+    {
+     "key": "D",
+     "label": "Trop de contacts humains."
+    },
+    {
+     "key": "E",
+     "label": "Un travail trop sédentaire."
+    },
+    {
+     "key": "F",
+     "label": "Des déplacements fréquents."
+    },
+    {
+     "key": "G",
+     "label": "Un travail physiquement exigeant."
+    },
+    {
+     "key": "H",
+     "label": "Des responsabilités trop importantes."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 87,
+   "section": 8,
+   "text": "Quelle importance accordes-tu au salaire ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Faible : d'autres critères passent avant."
+    },
+    {
+     "key": "B",
+     "label": "Moyenne : il doit être correct, sans être prioritaire."
+    },
+    {
+     "key": "C",
+     "label": "Importante : je souhaite une rémunération confortable."
+    },
+    {
+     "key": "D",
+     "label": "Très importante : le potentiel de rémunération pèsera fortement dans mon choix."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 88,
+   "section": 8,
+   "text": "Que préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Un emploi stable et sécurisé."
+    },
+    {
+     "key": "B",
+     "label": "Un emploi stable avec des possibilités d'évolution."
+    },
+    {
+     "key": "C",
+     "label": "Un emploi plus incertain mais qui me passionne."
+    },
+    {
+     "key": "D",
+     "label": "Une activité indépendante avec davantage de liberté."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 89,
+   "section": 8,
+   "text": "Quels horaires préférerais-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Des horaires fixes."
+    },
+    {
+     "key": "B",
+     "label": "Des horaires variables mais prévisibles."
+    },
+    {
+     "key": "C",
+     "label": "Des horaires flexibles que je peux organiser."
+    },
+    {
+     "key": "D",
+     "label": "Des horaires liés aux missions, avec des périodes plus chargées et d'autres plus calmes."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 90,
+   "section": 8,
+   "text": "Accepterais-tu de travailler certains week-ends ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, régulièrement."
+    },
+    {
+     "key": "B",
+     "label": "Oui, occasionnellement."
+    },
+    {
+     "key": "C",
+     "label": "Seulement exceptionnellement."
+    },
+    {
+     "key": "D",
+     "label": "Non."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 91,
+   "section": 8,
+   "text": "Accepterais-tu de travailler parfois la nuit ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui."
+    },
+    {
+     "key": "B",
+     "label": "Oui, occasionnellement."
+    },
+    {
+     "key": "C",
+     "label": "Seulement si le métier m'intéresse vraiment."
+    },
+    {
+     "key": "D",
+     "label": "Non."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 92,
+   "section": 8,
+   "text": "Quelle importance accordes-tu au télétravail ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Très importante : j'aimerais télétravailler souvent."
+    },
+    {
+     "key": "B",
+     "label": "Plutôt importante : quelques jours à distance seraient appréciables."
+    },
+    {
+     "key": "C",
+     "label": "Peu importante : je préfère travailler sur place."
+    },
+    {
+     "key": "D",
+     "label": "Aucune importance particulière."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 93,
+   "section": 8,
+   "text": "Aimerais-tu avoir la possibilité de travailler dans différentes villes ou différents pays ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, énormément : je suis prêt à déménager ou voyager."
+    },
+    {
+     "key": "B",
+     "label": "Oui, occasionnellement, pour des missions ou des opportunités."
+    },
+    {
+     "key": "C",
+     "label": "Pourquoi pas, si une occasion intéressante se présente."
+    },
+    {
+     "key": "D",
+     "label": "Je préfère rester dans la même région."
+    },
+    {
+     "key": "E",
+     "label": "Je souhaite rester près de chez moi."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 94,
+   "section": 8,
+   "text": "Dans quel type de structure aimerais-tu travailler ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Une entreprise privée."
+    },
+    {
+     "key": "B",
+     "label": "Un établissement public."
+    },
+    {
+     "key": "C",
+     "label": "Une association."
+    },
+    {
+     "key": "D",
+     "label": "Une entreprise que je créerais."
+    },
+    {
+     "key": "E",
+     "label": "En indépendant, à mon compte."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 95,
+   "section": 8,
+   "text": "Quel équilibre souhaites-tu entre travail et vie personnelle ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Une séparation très nette entre travail et vie personnelle."
+    },
+    {
+     "key": "B",
+     "label": "Un bon équilibre avec du temps libre régulier."
+    },
+    {
+     "key": "C",
+     "label": "Je peux consacrer beaucoup de temps à mon travail s'il me passionne."
+    },
+    {
+     "key": "D",
+     "label": "Je souhaite faire de ma carrière une priorité importante."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 96,
+   "section": 8,
+   "text": "Quelle place aimerais-tu donner à l'évolution professionnelle ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Je souhaite progresser rapidement."
+    },
+    {
+     "key": "B",
+     "label": "Je souhaite me spécialiser et devenir expert."
+    },
+    {
+     "key": "C",
+     "label": "Je souhaite évoluer vers des responsabilités."
+    },
+    {
+     "key": "D",
+     "label": "Je souhaite surtout conserver un métier qui me plaît."
+    },
+    {
+     "key": "E",
+     "label": "Je souhaite pouvoir changer régulièrement de domaine."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 97,
+   "section": 9,
+   "text": "Quelle(s) formation(s) après le bac t'attire(nt) le plus ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "BTS — Brevet de technicien supérieur."
+    },
+    {
+     "key": "B",
+     "label": "BUT — Bachelor universitaire de technologie."
+    },
+    {
+     "key": "C",
+     "label": "Licence universitaire."
+    },
+    {
+     "key": "D",
+     "label": "Classe préparatoire aux grandes écoles (CPGE)."
+    },
+    {
+     "key": "E",
+     "label": "École spécialisée (ingénierie, commerce, art, santé, etc.)."
+    },
+    {
+     "key": "F",
+     "label": "Formation en alternance."
+    },
+    {
+     "key": "G",
+     "label": "Entrer directement dans la vie professionnelle."
+    },
+    {
+     "key": "H",
+     "label": "Prendre une année de réflexion ou de césure avec un projet défini."
+    }
+   ],
+   "hasInfo": true,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 98,
+   "section": 9,
+   "text": "Combien d'années d'études pourrais-tu envisager ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "1 à 2 ans."
+    },
+    {
+     "key": "B",
+     "label": "3 ans."
+    },
+    {
+     "key": "C",
+     "label": "5 ans."
+    },
+    {
+     "key": "D",
+     "label": "Plus de 5 ans."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 99,
+   "section": 9,
+   "text": "Quel type de formation préfères-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Principalement pratique et professionnalisante."
+    },
+    {
+     "key": "B",
+     "label": "Principalement théorique et académique."
+    },
+    {
+     "key": "C",
+     "label": "Un équilibre entre théorie et pratique, avec des cours et des projets."
+    },
+    {
+     "key": "D",
+     "label": "Une formation avec beaucoup de stages ou d'immersion professionnelle."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 100,
+   "section": 9,
+   "text": "L'alternance t'intéresse-t-elle ?",
+   "note": "L'alternance combine des périodes de cours dans un établissement et des périodes de travail en entreprise. Elle permet d'acquérir de l'expérience professionnelle pendant les études et donne généralement lieu à une rémunération. Les deux principaux contrats sont l'apprentissage et la professionnalisation.",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, beaucoup : je souhaite apprendre en travaillant en entreprise."
+    },
+    {
+     "key": "B",
+     "label": "Oui, si cela correspond à la formation et au métier visé."
+    },
+    {
+     "key": "C",
+     "label": "Pourquoi pas, si je trouve une entreprise adaptée."
+    },
+    {
+     "key": "D",
+     "label": "Non, je préfère suivre une formation à temps plein."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 101,
+   "section": 9,
+   "text": "Serais-tu prêt à suivre des études exigeantes si le domaine te passionne ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, sans hésiter."
+    },
+    {
+     "key": "B",
+     "label": "Oui, si je suis bien accompagné et que je m'organise."
+    },
+    {
+     "key": "C",
+     "label": "Oui, à condition que les exigences soient liées à un objectif qui me motive."
+    },
+    {
+     "key": "D",
+     "label": "Je préfère une formation moins exigeante."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 102,
+   "section": 9,
+   "text": "Préférerais-tu une formation :",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Très spécialisée dès le départ."
+    },
+    {
+     "key": "B",
+     "label": "Assez générale avec plusieurs possibilités."
+    },
+    {
+     "key": "C",
+     "label": "Qui permet de se spécialiser progressivement."
+    },
+    {
+     "key": "D",
+     "label": "Qui laisse la possibilité de changer de voie ou de poursuivre dans plusieurs directions."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 103,
+   "section": 9,
+   "text": "Serais-tu prêt à déménager pour suivre une formation qui t'intéresse ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, partout en France."
+    },
+    {
+     "key": "B",
+     "label": "Oui, dans une autre région."
+    },
+    {
+     "key": "C",
+     "label": "Seulement si la formation est vraiment intéressante."
+    },
+    {
+     "key": "D",
+     "label": "Non, je préfère rester près de chez moi."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 104,
+   "section": 9,
+   "text": "Quelles contraintes pourraient influencer ton choix d'études ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Le budget et les frais de formation."
+    },
+    {
+     "key": "B",
+     "label": "Le logement et le coût de la vie."
+    },
+    {
+     "key": "C",
+     "label": "Les transports et le temps de trajet."
+    },
+    {
+     "key": "D",
+     "label": "La distance avec ma famille et mes proches."
+    },
+    {
+     "key": "E",
+     "label": "Les conditions d'admission et le niveau demandé."
+    },
+    {
+     "key": "F",
+     "label": "La durée des études."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 105,
+   "section": 9,
+   "text": "Comment vois-tu la possibilité de changer de voie après une première formation ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Cela ne me dérange pas : je suis prêt à réorienter mon parcours."
+    },
+    {
+     "key": "B",
+     "label": "Je trouve cela intéressant : une première formation peut ouvrir d'autres portes."
+    },
+    {
+     "key": "C",
+     "label": "Cela m'inquiète un peu : je préfère limiter les changements."
+    },
+    {
+     "key": "D",
+     "label": "Je préférerais être sûr de mon choix avant de commencer."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 106,
+   "section": 9,
+   "text": "Quelle est ta priorité après le bac ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Commencer à travailler rapidement."
+    },
+    {
+     "key": "B",
+     "label": "Acquérir des compétences professionnelles."
+    },
+    {
+     "key": "C",
+     "label": "Continuer des études dans un domaine qui me plaît."
+    },
+    {
+     "key": "D",
+     "label": "Garder plusieurs possibilités ouvertes."
+    },
+    {
+     "key": "E",
+     "label": "Trouver une formation qui me permette de travailler et d'étudier."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 107,
+   "section": 10,
+   "text": "As-tu déjà effectué un stage ou une immersion professionnelle ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, plusieurs."
+    },
+    {
+     "key": "B",
+     "label": "Oui, un seul."
+    },
+    {
+     "key": "C",
+     "label": "J'ai effectué une observation ponctuelle."
+    },
+    {
+     "key": "D",
+     "label": "Non."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 108,
+   "section": 10,
+   "text": "Si tu as déjà effectué un stage ou une expérience professionnelle, qu'as-tu préféré ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Observer le travail des professionnels."
+    },
+    {
+     "key": "B",
+     "label": "Réaliser des tâches concrètes."
+    },
+    {
+     "key": "C",
+     "label": "Échanger avec les personnes."
+    },
+    {
+     "key": "D",
+     "label": "Découvrir un domaine nouveau."
+    },
+    {
+     "key": "E",
+     "label": "Comprendre comment fonctionne une organisation."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 109,
+   "section": 10,
+   "text": "As-tu déjà créé quelque chose dont tu étais fier ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, un projet informatique ou numérique."
+    },
+    {
+     "key": "B",
+     "label": "Oui, une création artistique."
+    },
+    {
+     "key": "C",
+     "label": "Oui, un objet ou une réalisation manuelle."
+    },
+    {
+     "key": "D",
+     "label": "Oui, un projet scolaire ou collectif."
+    },
+    {
+     "key": "E",
+     "label": "Oui, une initiative personnelle."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 110,
+   "section": 10,
+   "text": "As-tu déjà aidé quelqu'un à apprendre ou à comprendre quelque chose ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Oui, régulièrement."
+    },
+    {
+     "key": "B",
+     "label": "Oui, plusieurs fois."
+    },
+    {
+     "key": "C",
+     "label": "Une seule fois."
+    },
+    {
+     "key": "D",
+     "label": "Non, pas encore."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 111,
+   "section": 10,
+   "text": "Dans quelles activités les autres reconnaissent-ils le plus souvent tes qualités ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Réflexion et logique."
+    },
+    {
+     "key": "B",
+     "label": "Communication et expression."
+    },
+    {
+     "key": "C",
+     "label": "Organisation."
+    },
+    {
+     "key": "D",
+     "label": "Créativité."
+    },
+    {
+     "key": "E",
+     "label": "Travail manuel et technique."
+    },
+    {
+     "key": "F",
+     "label": "Écoute et accompagnement."
+    },
+    {
+     "key": "G",
+     "label": "Informatique."
+    },
+    {
+     "key": "H",
+     "label": "Persévérance et sérieux."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 112,
+   "section": 10,
+   "text": "Quelle expérience aimerais-tu essayer pour mieux choisir ton orientation ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Faire un stage dans une entreprise."
+    },
+    {
+     "key": "B",
+     "label": "Observer un professionnel pendant une journée."
+    },
+    {
+     "key": "C",
+     "label": "Participer à un projet concret."
+    },
+    {
+     "key": "D",
+     "label": "Réaliser une immersion dans un établissement de formation."
+    },
+    {
+     "key": "E",
+     "label": "Faire du bénévolat dans une association."
+    },
+    {
+     "key": "F",
+     "label": "Tester plusieurs activités professionnelles."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 113,
+   "section": 11,
+   "text": "Si tu pouvais observer un professionnel pendant une journée, quel univers choisirais-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Sciences et recherche."
+    },
+    {
+     "key": "B",
+     "label": "Informatique et technologie."
+    },
+    {
+     "key": "C",
+     "label": "Santé et médecine."
+    },
+    {
+     "key": "D",
+     "label": "Commerce et entreprise."
+    },
+    {
+     "key": "E",
+     "label": "Droit et justice."
+    },
+    {
+     "key": "F",
+     "label": "Arts et création."
+    },
+    {
+     "key": "G",
+     "label": "Éducation et accompagnement."
+    },
+    {
+     "key": "H",
+     "label": "Construction et métiers techniques."
+    },
+    {
+     "key": "I",
+     "label": "Environnement et nature."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 114,
+   "section": 11,
+   "text": "Si tu pouvais essayer trois métiers sans prendre de risque, quels types de métiers choisirais-tu ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Un métier scientifique ou technique."
+    },
+    {
+     "key": "B",
+     "label": "Un métier créatif."
+    },
+    {
+     "key": "C",
+     "label": "Un métier humain ou social."
+    },
+    {
+     "key": "D",
+     "label": "Un métier commercial ou entrepreneurial."
+    },
+    {
+     "key": "E",
+     "label": "Un métier manuel."
+    },
+    {
+     "key": "F",
+     "label": "Un métier lié à la communication."
+    },
+    {
+     "key": "G",
+     "label": "Un métier lié à la recherche."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 115,
+   "section": 11,
+   "text": "Quel type de métier imagines-tu spontanément pour toi ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Un métier où je crée."
+    },
+    {
+     "key": "B",
+     "label": "Un métier où je résous des problèmes."
+    },
+    {
+     "key": "C",
+     "label": "Un métier où j'aide les autres."
+    },
+    {
+     "key": "D",
+     "label": "Un métier où je dirige ou coordonne."
+    },
+    {
+     "key": "E",
+     "label": "Un métier où je découvre et fais de la recherche."
+    },
+    {
+     "key": "F",
+     "label": "Un métier où je construis ou répare."
+    },
+    {
+     "key": "G",
+     "label": "Un métier où je communique et transmets des idées."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 116,
+   "section": 11,
+   "text": "Qu'est-ce qui compte le plus dans un futur métier ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Le salaire."
+    },
+    {
+     "key": "B",
+     "label": "La passion et l'intérêt."
+    },
+    {
+     "key": "C",
+     "label": "L'utilité sociale."
+    },
+    {
+     "key": "D",
+     "label": "La stabilité."
+    },
+    {
+     "key": "E",
+     "label": "La liberté et l'autonomie."
+    },
+    {
+     "key": "F",
+     "label": "La créativité."
+    },
+    {
+     "key": "G",
+     "label": "Les possibilités d'évolution."
+    },
+    {
+     "key": "H",
+     "label": "L'équilibre entre travail et vie personnelle."
+    },
+    {
+     "key": "I",
+     "label": "La reconnaissance."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 117,
+   "section": 11,
+   "text": "Qu'aimerais-tu absolument éviter dans ton futur métier ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Un travail trop répétitif."
+    },
+    {
+     "key": "B",
+     "label": "Un travail trop stressant."
+    },
+    {
+     "key": "C",
+     "label": "Un travail sans contact humain."
+    },
+    {
+     "key": "D",
+     "label": "Un travail avec trop de contacts humains."
+    },
+    {
+     "key": "E",
+     "label": "Un travail trop physique."
+    },
+    {
+     "key": "F",
+     "label": "Un travail trop sédentaire."
+    },
+    {
+     "key": "G",
+     "label": "Un travail sans perspectives d'évolution."
+    },
+    {
+     "key": "H",
+     "label": "Des horaires incompatibles avec ma vie personnelle."
+    },
+    {
+     "key": "I",
+     "label": "Un travail qui ne m'intéresse pas."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 118,
+   "section": 11,
+   "text": "Qu'aimerais-tu savoir en priorité avant de choisir tes études ?",
+   "note": "",
+   "type": "multi",
+   "max": 3,
+   "options": [
+    {
+     "key": "A",
+     "label": "Les métiers accessibles après la formation."
+    },
+    {
+     "key": "B",
+     "label": "Le contenu réel des études."
+    },
+    {
+     "key": "C",
+     "label": "La difficulté et le niveau attendu."
+    },
+    {
+     "key": "D",
+     "label": "Les débouchés et les rémunérations possibles."
+    },
+    {
+     "key": "E",
+     "label": "Les conditions de travail dans les métiers."
+    },
+    {
+     "key": "F",
+     "label": "Les possibilités de poursuite d'études."
+    },
+    {
+     "key": "G",
+     "label": "Les possibilités de réorientation."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 119,
+   "section": 11,
+   "text": "Si tu pouvais essayer une activité dès cette semaine pour découvrir un domaine, laquelle choisirais-tu ?",
+   "note": "",
+   "type": "single",
+   "max": 1,
+   "options": [
+    {
+     "key": "A",
+     "label": "Créer un petit programme ou un site."
+    },
+    {
+     "key": "B",
+     "label": "Réaliser une expérience scientifique."
+    },
+    {
+     "key": "C",
+     "label": "Participer à une activité associative."
+    },
+    {
+     "key": "D",
+     "label": "Créer un projet artistique."
+    },
+    {
+     "key": "E",
+     "label": "Construire ou réparer quelque chose."
+    },
+    {
+     "key": "F",
+     "label": "Observer un professionnel."
+    },
+    {
+     "key": "G",
+     "label": "Découvrir une formation ou assister à un cours."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  },
+  {
+   "id": 120,
+   "section": 11,
+   "text": "Si tu devais choisir deux directions à explorer pendant les deux prochaines années, lesquelles te tenteraient le plus ?",
+   "note": "",
+   "type": "multi",
+   "max": 2,
+   "options": [
+    {
+     "key": "A",
+     "label": "Sciences et recherche."
+    },
+    {
+     "key": "B",
+     "label": "Informatique et numérique."
+    },
+    {
+     "key": "C",
+     "label": "Santé et médecine."
+    },
+    {
+     "key": "D",
+     "label": "Psychologie et sciences humaines."
+    },
+    {
+     "key": "E",
+     "label": "Commerce, économie et gestion."
+    },
+    {
+     "key": "F",
+     "label": "Droit et politique."
+    },
+    {
+     "key": "G",
+     "label": "Arts, design et communication."
+    },
+    {
+     "key": "H",
+     "label": "Ingénierie et métiers techniques."
+    },
+    {
+     "key": "I",
+     "label": "Enseignement et accompagnement."
+    },
+    {
+     "key": "J",
+     "label": "Environnement et agriculture."
+    },
+    {
+     "key": "K",
+     "label": "Sport."
+    }
+   ],
+   "hasInfo": false,
+   "scaleMax": null,
+   "scaleHelp": null
+  }
+ ]
+}
