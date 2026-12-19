@@ -29,7 +29,7 @@ export default function SessionPage() {
   if (done) {
     const answered = list.filter((q) => answers[q.id]).length
     return (
-      <Page title={`Séance ${session.id} terminée 🎉`} subtitle={session.title}>
+      <Page title={`Séance ${session.id} terminée 🎉`} subtitle={session.title} participantNav>
         <Card>
           <p className="text-lg font-semibold">Bravo, tu as répondu à {answered} question(s) sur {list.length}.</p>
           <p className="mt-2 text-slate-700">
@@ -67,7 +67,7 @@ export default function SessionPage() {
   }
 
   return (
-    <Page title={`Séance ${session.id} · ${session.title}`} backTo="/seances">
+    <Page title={`Séance ${session.id} · ${session.title}`} backTo="/seances" participantNav>
       <QuestionForm
         key={question.id}
         question={question}

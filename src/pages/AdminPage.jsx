@@ -4,6 +4,8 @@ import { Button, Card, Page } from '../components/Layout'
 import { QUESTION_BY_ID, answerLabel, formatDate } from '../lib/format'
 import { sessionOfQuestion } from '../data/sessions'
 import { buildRows, downloadCsv, downloadExcel } from '../lib/exportData'
+import AdminResults from './AdminResults'
+import { normalizeResults, resultStatusForParticipant } from '../lib/results'
 
 function AdminLogin() {
   const [email, setEmail] = useState('')
@@ -53,6 +55,8 @@ function AdminLogin() {
 function AdminDashboard() {
   const [progress, setProgress] = useState([])
   const [selected, setSelected] = useState(null)
+  const [resultStatuses, setResultStatuses] = useState({})
+  const [resultsParticipant, setResultsParticipant] = useState(null)
   const [answers, setAnswers] = useState([])
   const [history, setHistory] = useState([])
   const [newPrenom, setNewPrenom] = useState('')
@@ -64,6 +68,26 @@ function AdminDashboard() {
     const { data, error: err } = await supabase.rpc('admin_progress')
     if (err) setError(err.message)
     else setProgress(data || [])
+  }, [])
+
+  const loadResultStatuses = useCallback(async (participants) => {
+    const rows = participants || []
+    if (rows.length === 0) {
+      setResultStatuses({})
+      return
+    }
+    const pairs = await Promise.all(rows.map(async (participant) => {
+      try {
+        const { data, error: rpcError } = await supabase.rpc('admin_get_results', {
+          p_participant_id: participant.participant_id,
+        })
+        if (rpcError) return [participant.participant_id, null]
+        return [participant.participant_id, normalizeResults(data)]
+      } catch {
+        return [participant.participant_id, null]
+      }
+    }))
+    setResultStatuses(Object.fromEntries(pairs))
   }, [])
 
   const loadDetail = useCallback(async (participantId) => {
@@ -83,6 +107,10 @@ function AdminDashboard() {
     setAnswers(a.data || [])
     setHistory(h.data || [])
   }, [])
+
+  useEffect(() => {
+    loadResultStatuses(progress)
+  }, [progress, loadResultStatuses])
 
   useEffect(() => {
     selectedRef.current = selected?.participant_id ?? null
@@ -198,6 +226,7 @@ function AdminDashboard() {
                 <th className="py-2 pr-3">Prénom</th>
                 <th className="pr-3">Progression</th>
                 <th className="pr-3">Dernière activité</th>
+                <th className="pr-3">Résultats</th>
                 <th />
               </tr>
             </thead>
@@ -207,6 +236,31 @@ function AdminDashboard() {
                   <td className="py-2 pr-3 font-semibold">{p.prenom}</td>
                   <td className="pr-3">{p.answered_count} / 120</td>
                   <td className="pr-3">{formatDate(p.last_activity) || '—'}</td>
+                  <td className="pr-3">
+                    {(() => {
+                      const result = resultStatuses[p.participant_id]
+                      const status = result
+                        ? resultStatusForParticipant(p, result)
+                        : Number(p.answered_count || 0) < 120
+                          ? 'Incomplet'
+                          : 'À préparer'
+                      const style = status === 'Publié'
+                        ? 'border-primary bg-pale text-primary-dark'
+                        : status === 'Brouillon'
+                          ? 'border-border bg-white text-ink'
+                          : 'border-border bg-page text-ink'
+                      return (
+                        <button
+                          type="button"
+                          onClick={() => setResultsParticipant(p)}
+                          aria-label={`Ouvrir les résultats de ${p.prenom} : ${status}`}
+                          className={`min-h-10 whitespace-nowrap rounded-full border px-3 py-1 text-xs font-bold ${style}`}
+                        >
+                          {status}
+                        </button>
+                      )
+                    })()}
+                  </td>
                   <td className="text-right whitespace-nowrap space-x-3">
                     <button type="button" className="text-indigo-700 underline" onClick={() => setSelected(p)}>
                       Voir
@@ -293,6 +347,14 @@ function AdminDashboard() {
             {answers.length === 0 && <p className="text-slate-600">Aucune réponse pour le moment.</p>}
           </div>
         </Card>
+      )}
+
+      {resultsParticipant && (
+        <AdminResults
+          participant={resultsParticipant}
+          onClose={() => setResultsParticipant(null)}
+          onSaved={loadProgress}
+        />
       )}
     </Page>
   )

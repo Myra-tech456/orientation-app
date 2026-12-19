@@ -1,5 +1,45 @@
 @import "tailwindcss";
 
+:root {
+  --primary: #3F5F8F;
+  --primary-dark: #2F4A73;
+  --pale: #E9EFF7;
+  --border: #C8D5E8;
+  --text: #1E2A3B;
+  --page: #F6F8FB;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-pale: var(--pale);
+  --color-border: var(--border);
+  --color-ink: var(--text);
+  --color-page: var(--page);
+
+  /* Alias de compatibilité pour les classes indigo actuellement utilisées. */
+  --color-indigo-50: var(--pale);
+  --color-indigo-100: var(--pale);
+  --color-indigo-200: var(--border);
+  --color-indigo-300: var(--border);
+  --color-indigo-400: var(--primary);
+  --color-indigo-500: var(--primary);
+  --color-indigo-600: var(--primary);
+  --color-indigo-700: var(--primary-dark);
+  --color-indigo-800: var(--primary-dark);
+  --color-indigo-900: var(--primary-dark);
+  --color-indigo-950: var(--primary-dark);
+
+  /* Les fonds/textes Tailwind les plus utilisés reprennent la palette demandée. */
+  --color-slate-50: var(--page);
+  --color-slate-100: var(--pale);
+  --color-slate-200: var(--border);
+  --color-slate-300: var(--border);
+  --color-slate-700: var(--text);
+  --color-slate-800: var(--text);
+  --color-slate-900: var(--text);
+}
+
 html {
   -webkit-text-size-adjust: 100%;
 }
@@ -7,12 +47,50 @@ html {
 body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: #f8fafc;
-  color: #0f172a;
+  background: var(--page);
+  color: var(--text);
 }
 
 textarea,
 input,
-button {
+button,
+select {
   font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #1E2A3B !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-card {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #C8D5E8 !important;
+  }
+
+  a {
+    color: #2F4A73 !important;
+    text-decoration: underline;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
 }

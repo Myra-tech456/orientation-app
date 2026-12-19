@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import ParticipantTabs from './ParticipantTabs'
 
 export function Spinner() {
   return (

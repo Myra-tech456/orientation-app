@@ -28,7 +28,7 @@ export default function SessionsPage() {
   }
 
   return (
-    <Page title={`Bonjour ${user.prenom} 👋`} subtitle={`${answeredTotal} / 120 questions répondues`}>
+    <Page title={`Bonjour ${user.prenom} 👋`} subtitle={`${answeredTotal} / 120 questions répondues`} participantNav>
       <div className="h-3 bg-slate-200 rounded-full overflow-hidden mb-5">
         <div className="h-full bg-green-500" style={{ width: `${(answeredTotal / 120) * 100}%` }} />
       </div>

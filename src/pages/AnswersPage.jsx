@@ -30,7 +30,7 @@ export default function AnswersPage() {
   }
 
   return (
-    <Page title="Mes réponses" subtitle={`${list.length} réponse(s) enregistrée(s)`} backTo="/seances">
+    <Page title="Mes réponses" subtitle={`${list.length} réponse(s) enregistrée(s)`} backTo="/seances" participantNav>
       <div className="flex gap-3 mb-4">
         <Button onClick={exportExcel} disabled={list.length === 0} className="flex-1">
           ⬇️ Excel (.xlsx)
