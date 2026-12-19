@@ -9,11 +9,13 @@ export function Spinner() {
   )
 }
 
-export function Page({ title, subtitle, backTo, children, wide = false }) {
+export function Page({ title, subtitle, backTo, children, wide = false, participantNav = false }) {
+  const width = wide || participantNav ? 'max-w-6xl' : 'max-w-2xl'
+
   return (
     <div className="min-h-screen bg-slate-50">
       <header className="bg-indigo-700 text-white">
-        <div className={`mx-auto px-4 py-4 ${wide ? 'max-w-5xl' : 'max-w-2xl'}`}>
+        <div className={`mx-auto px-4 py-4 ${width}`}>
           {backTo && (
             <Link to={backTo} className="text-sm text-indigo-100 underline">
               ← Retour
@@ -23,7 +25,14 @@ export function Page({ title, subtitle, backTo, children, wide = false }) {
           {subtitle && <p className="text-sm text-indigo-100 mt-1">{subtitle}</p>}
         </div>
       </header>
-      <main className={`mx-auto px-4 py-5 ${wide ? 'max-w-5xl' : 'max-w-2xl'}`}>{children}</main>
+      <main className={`mx-auto px-4 py-5 ${width}`}>
+        {participantNav ? (
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-6">
+            <ParticipantTabs />
+            <div className="min-w-0">{children}</div>
+          </div>
+        ) : children}
+      </main>
     </div>
   )
 }

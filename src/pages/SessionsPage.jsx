@@ -28,10 +28,15 @@ export default function SessionsPage() {
   }
 
   return (
-    <Page title={`Bonjour ${user.prenom} 👋`} subtitle={`${answeredTotal} / 120 questions répondues`} participantNav>
+    <Page title={`Bonjour ${user.prenom} `} subtitle={`${answeredTotal} / 120 questions répondues`} participantNav>
       <div className="h-3 bg-slate-200 rounded-full overflow-hidden mb-5">
         <div className="h-full bg-green-500" style={{ width: `${(answeredTotal / 120) * 100}%` }} />
       </div>
+
+      <Link to="/resultats" className="mb-5 flex min-h-14 items-center justify-between gap-3 rounded-2xl border border-border bg-white px-4 py-3 font-semibold text-primary-dark shadow-sm hover:bg-pale">
+        <span>Mes résultats d’orientation</span>
+        <span aria-hidden="true">Voir →</span>
+      </Link>
 
       <div className="space-y-3">
         {progress.map((s) => {
@@ -67,12 +72,6 @@ export default function SessionsPage() {
       </div>
 
       <div className="mt-6 space-y-3">
-        <Link
-          to="/mes-reponses"
-          className="block text-center rounded-xl bg-white border-2 border-indigo-600 text-indigo-700 py-3 font-semibold"
-        >
-          📄 Mes réponses (tableau Excel)
-        </Link>
         <Button variant="secondary" onClick={logout} className="w-full">
           Se déconnecter
         </Button>

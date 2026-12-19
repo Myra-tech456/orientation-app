@@ -45,9 +45,7 @@ export default function LoginPage() {
     <div className="min-h-screen bg-gradient-to-b from-indigo-700 to-indigo-500 flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <h1 className="text-3xl font-extrabold text-white text-center">Questionnaire d’orientation</h1>
-        <p className="text-indigo-100 text-center mt-2 mb-6">
-          120 questions pour mieux comprendre tes goûts et explorer des pistes d’études.
-        </p>
+        
 
         {!user ? (
           <Card>
@@ -78,7 +76,7 @@ export default function LoginPage() {
           </Card>
         ) : (
           <Card>
-            <h2 className="text-xl font-bold">Bonjour {user.prenom} 👋</h2>
+            <h2 className="text-xl font-bold">Bonjour {user.prenom} </h2>
             <p className="mt-3 text-slate-700">
               Ce questionnaire est un outil de réflexion : il ne choisit pas ton métier à ta place. Il y
               a 12 séances de 6 à 12 questions. Pour chaque question, tu choisis une réponse puis tu
