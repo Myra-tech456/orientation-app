@@ -86,7 +86,7 @@ export default function ResultsPage() {
       {!loading && !error && result?.status === 'pending' && (
         <Card>
           <span className="inline-flex rounded-full border border-border bg-pale px-3 py-1 text-sm font-bold text-primary-dark">En attente</span>
-          <p className="mt-4 whitespace-pre-line text-ink">Ton questionnaire est terminé !{'\n'}Tes réponses sont en cours d’analyse. Tes pistes d’orientation seront disponibles ici prochainement.</p>
+          <p className="mt-4 whitespace-pre-line text-ink">Ton questionnaire est terminé !Danke schön für deine antworten !{'\n'}Tes réponses sont en cours d’analyse. Tes pistes d’orientation seront disponibles ici prochainement.</p>
         </Card>
       )}
       {!loading && !error && result?.status === 'published' && (
