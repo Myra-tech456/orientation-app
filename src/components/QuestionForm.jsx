@@ -17,13 +17,23 @@ function draftFromSaved(a) {
   }
 }
 
-function sameDraft(a, b) {
+function sameDraft(a, b, ordered = false) {
+  const choicesA = ordered ? a.choices : [...a.choices].sort()
+  const choicesB = ordered ? b.choices : [...b.choices].sort()
   return (
-    [...a.choices].sort().join(',') === [...b.choices].sort().join(',') &&
+    choicesA.join(',') === choicesB.join(',') &&
     a.scale === b.scale &&
     a.dontKnow === b.dontKnow &&
     a.justification.trim() === b.justification.trim()
   )
+}
+
+function isCompleteRanking(question, choices) {
+  if (!question?.options?.length || !Array.isArray(choices) || choices.length !== question.options.length) {
+    return false
+  }
+  const uniqueChoices = new Set(choices)
+  return uniqueChoices.size === question.options.length && question.options.every((option) => uniqueChoices.has(option.key))
 }
 
 const ERRORS = {
@@ -54,9 +64,14 @@ export default function QuestionForm({
 
   const justificationOk = draft.justification.trim().length >= MIN_JUSTIFICATION
   const answerOk =
-    draft.dontKnow || (q.type === 'scale' ? draft.scale !== null : draft.choices.length > 0)
+    draft.dontKnow ||
+    (q.type === 'scale'
+      ? draft.scale !== null
+      : q.type === 'ranking'
+        ? isCompleteRanking(q, draft.choices)
+        : draft.choices.length > 0)
   const valid = justificationOk && answerOk
-  const changed = !saved || !sameDraft(draft, draftFromSaved(saved))
+  const changed = !saved || !sameDraft(draft, draftFromSaved(saved), q.type === 'ranking')
 
   function toggleChoice(key) {
     if (locked) return
@@ -71,6 +86,37 @@ export default function QuestionForm({
   function pickScale(n) {
     if (locked) return
     setDraft((d) => ({ ...d, scale: n, dontKnow: false }))
+  }
+
+  function moveRankedChoice(key, direction) {
+    if (locked || draft.dontKnow) return
+    setDraft((d) => {
+      const order = isCompleteRanking(q, d.choices)
+        ? [...d.choices]
+        : q.options.map((option) => option.key)
+      const index = order.indexOf(key)
+      const nextIndex = index + direction
+      if (index < 0 || nextIndex < 0 || nextIndex >= order.length) return d
+      ;[order[index], order[nextIndex]] = [order[nextIndex], order[index]]
+      return { ...d, choices: order, dontKnow: false }
+    })
+  }
+
+  function dropRankedChoice(targetKey, event) {
+    event.preventDefault()
+    if (locked || draft.dontKnow) return
+    const movingKey = event.dataTransfer.getData('text/plain')
+    if (!movingKey || movingKey === targetKey) return
+    setDraft((d) => {
+      const order = isCompleteRanking(q, d.choices)
+        ? [...d.choices]
+        : q.options.map((option) => option.key)
+      const sourceIndex = order.indexOf(movingKey)
+      const targetIndex = order.indexOf(targetKey)
+      if (sourceIndex < 0 || targetIndex < 0) return d
+      ;[order[sourceIndex], order[targetIndex]] = [order[targetIndex], order[sourceIndex]]
+      return { ...d, choices: order, dontKnow: false }
+    })
   }
 
   function toggleDontKnow() {
@@ -112,6 +158,12 @@ export default function QuestionForm({
 
   const selectedCount = draft.choices.length
   const info = infoKey ? formationInfo[infoKey] : null
+  const rankingOrder =
+    q.type === 'ranking'
+      ? isCompleteRanking(q, draft.choices)
+        ? draft.choices
+        : q.options.map((option) => option.key)
+      : []
 
   return (
     <div className="pb-32">
@@ -171,6 +223,69 @@ export default function QuestionForm({
             ))}
           </div>
         ) : (
+          q.type === 'ranking' ? (
+            <div>
+              {saved && !saved.dont_know && !isCompleteRanking(q, saved.choices || []) && (
+                <p role="status" className="mb-3 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
+                  {locked
+                    ? 'Ta réponse a été enregistrée avant ce classement et ne peut plus être modifiée depuis cette page.'
+                    : 'Ta réponse précédente ne contenait pas le classement. Classe les critères pour la remplacer.'}
+                </p>
+              )}
+              <ol className="space-y-2" aria-label="Critères classés du plus important au moins important">
+                {rankingOrder.map((key, index) => {
+                  const option = q.options.find((item) => item.key === key)
+                  if (!option) return null
+                  return (
+                    <li key={key}>
+                      <div
+                        draggable={!locked && !draft.dontKnow}
+                        onDragStart={(event) => {
+                          event.dataTransfer.setData('text/plain', key)
+                          event.dataTransfer.effectAllowed = 'move'
+                        }}
+                        onDragOver={(event) => event.preventDefault()}
+                        onDrop={(event) => dropRankedChoice(key, event)}
+                        className={`flex min-h-16 items-center gap-3 rounded-xl border-2 bg-white px-3 py-3 ${
+                          locked || draft.dontKnow
+                            ? 'border-slate-200 opacity-70'
+                            : 'border-slate-300 cursor-grab active:cursor-grabbing'
+                        }`}
+                      >
+                        <span
+                          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 font-bold text-slate-700"
+                          aria-label={`Priorité ${index + 1}`}
+                        >
+                          {index + 1}
+                        </span>
+                        <span className="flex-1 font-medium">{option.label}</span>
+                        <div className="flex shrink-0 gap-1">
+                          <button
+                            type="button"
+                            disabled={locked || draft.dontKnow || index === 0}
+                            onClick={() => moveRankedChoice(key, -1)}
+                            aria-label={`Monter ${option.label}`}
+                            className="min-h-10 min-w-10 rounded-lg border border-slate-300 text-lg font-bold disabled:opacity-40"
+                          >
+                            <span aria-hidden="true">↑</span>
+                          </button>
+                          <button
+                            type="button"
+                            disabled={locked || draft.dontKnow || index === rankingOrder.length - 1}
+                            onClick={() => moveRankedChoice(key, 1)}
+                            aria-label={`Descendre ${option.label}`}
+                            className="min-h-10 min-w-10 rounded-lg border border-slate-300 text-lg font-bold disabled:opacity-40"
+                          >
+                            <span aria-hidden="true">↓</span>
+                          </button>
+                        </div>
+                      </div>
+                    </li>
+                  )
+                })}
+              </ol>
+            </div>
+          ) : (
           q.options.map((o) => {
             const selected = draft.choices.includes(o.key)
             const full = q.type === 'multi' && !selected && selectedCount >= q.max
@@ -203,6 +318,7 @@ export default function QuestionForm({
               </div>
             )
           })
+          )
         )}
 
         <button

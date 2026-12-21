@@ -78,17 +78,17 @@ export default function LoginPage() {
           </Card>
         ) : (
           <Card>
-            <h2 className="text-xl font-bold">Bonjour {user.prenom} 👋</h2>
+            <h2 className="text-xl font-bold">Bonjour {user.prenom} 💫🤍</h2>
             <p className="mt-3 text-slate-700">
-              Ce questionnaire est un outil de réflexion : il ne choisit pas ton métier à ta place. Il y
-              a 12 séances de 6 à 12 questions. Pour chaque question, tu choisis une réponse puis tu
+              Ce questionnaire est un outil de réflexion : il ne choisit pas ton métier,ni ta spé à ta place (de toute façon j'ai pas mis la fonctionnalité) .
+               Il y a 12 séances de 6 à 12 questions. Pour chaque question, tu choisis une réponse puis tu
               expliques ton choix.
             </p>
             <ul className="mt-3 list-disc pl-5 text-sm text-slate-700 space-y-1">
               <li>Tes réponses sont enregistrées au fur et à mesure.</li>
-              <li>Tu peux modifier chaque réponse pendant 24 h après l’avoir validée.</li>
-              <li>Tes réponses sont visibles uniquement par la personne qui t’a donné ce code.</li>
-              <li>Tu peux supprimer toutes tes données à tout moment depuis la page des séances.</li>
+              <li>Tu peux modifier chaque réponse pendant 24 h après l’avoir validée.(j'avais juste envie de mettre des comptes à rebours)</li>
+              <li>Tes réponses sont visibles uniquement par la personne qui t’a donné ce code.(par moi du coup;)</li>
+              <li>Tu peux supprimer toutes tes données à tout moment depuis la page des séances.(your secret are safe with me)</li>
             </ul>
             <label className="mt-4 flex items-start gap-3 text-sm">
               <input

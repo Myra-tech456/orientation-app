@@ -36,7 +36,7 @@ export default function Countdown({ lockedAt, onExpire }) {
   }
   return (
     <span className="text-amber-700">
-      ⏳ Modifiable encore : <strong className="tabular-nums">{formatRemaining(remaining)}</strong>
+      ⏳ temps restant pour modifier : <strong className="tabular-nums">{formatRemaining(remaining)}</strong>
     </span>
   )
 }

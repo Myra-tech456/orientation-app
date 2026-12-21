@@ -1,10 +1,10 @@
 {
  "sections": [
-  "j'ai pas d'idée de titre",
-  "École et methodes de travail",
-  "centres d'intérêt",
-  "activités favorites",
-  "sociabilité et travail d'équipe",
+  "Fonctionnement personnel",
+  "École et façon d'apprendre",
+  "Tes centres d'intérêt",
+  "Les activités que tu aimes",
+  "Relations aux autres et travail d'équipe",
   "Ta manière idéale de travailler",
   "Stress, responsabilités et contraintes",
   "Conditions de vie et travail",
@@ -2254,26 +2254,38 @@
   {
    "id": 87,
    "section": 8,
-   "text": "Quelle importance accordes-tu au salaire ?",
-   "note": "",
-   "type": "single",
-   "max": 1,
+   "text": "Classe par ordre de priorité",
+   "note": "Le critère placé en haut est ta priorité la plus importante. Fais glisser les critères ou utilise les flèches pour les déplacer.",
+   "type": "ranking",
+   "max": 7,
    "options": [
     {
      "key": "A",
-     "label": "Faible : d'autres critères passent avant."
+     "label": "intérêt des tâches au quotidien"
     },
     {
      "key": "B",
-     "label": "Moyenne : il doit être correct, sans être prioritaire."
+     "label": "salaire"
     },
     {
      "key": "C",
-     "label": "Importante : je souhaite une rémunération confortable."
+     "label": "temps libre et équilibre entre travail et vie personnelle"
     },
     {
      "key": "D",
-     "label": "Très importante : le potentiel de rémunération pèsera fortement dans mon choix."
+     "label": "sécurité de l'emploi"
+    },
+    {
+     "key": "E",
+     "label": "autonomie dans ma façon de travailler"
+    },
+    {
+     "key": "F",
+     "label": "créativité et variété des tâches"
+    },
+    {
+     "key": "G",
+     "label": "ambiance et travail en équipe"
     }
    ],
    "hasInfo": false,
